@@ -1,0 +1,13 @@
+{
+  "commands": [
+    {
+      "name": "/help",
+      "description": "Shows this help message"
+    },
+
+    {
+      "name": "/spam",
+      "description": "Spams Message (Educational Only)"
+    }
+  ]
+}
